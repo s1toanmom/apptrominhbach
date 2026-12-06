@@ -1,0 +1,10 @@
+{
+  "description": "Giúp sinh viên LHU đánh giá rủi ro tin thuê trọ, tra cứu phòng đã xác minh và dùng checklist kiểm tra phòng, hợp đồng trước khi đặt cọc.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

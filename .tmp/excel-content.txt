@@ -1,0 +1,292 @@
+status: exited
+stdout file: /figaro/tool-output/bash/2/stdout (60537 bytes)
+stderr file: /figaro/tool-output/bash/2/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+
+### Thông tin nhóm
+B1=THÔNG TIN NHÓM VÀ DỰ ÁN
+B2=Điền một lần ở đầu học phần, cập nhật khi đổi hướng
+B4=Dự án
+B5=Tên dự án | C5=Công cụ hỗ trợ tìm trọ minh bạch và cảnh báo phòng trọ "ảo" cho tân sinh viên
+B6=Tên nhóm | C6=ToMs
+B7=Lĩnh vực chính | C7=Công nghệ thông tin
+B8=Giảng viên hướng dẫn | C8=ThS. Văn Đình Vỹ Phương
+B9=Vấn đề dự kiến (1 câu, sẽ làm rõ ở Phase 1) | C9=Tân sinh viên (nhất là người từ tỉnh khác) dễ bị mất tiền cọc hoặc thuê phải phòng trọ "ảo", không đúng quảng cáo, do thiếu cách kiểm tra nhanh tin đăng và thiếu thông tin minh bạch về giá, về chủ trọ.
+B11=Đối tác (người/tổ chức sẽ dùng sản phẩm)
+B12=Họ tên, vai trò | C12=Nguyễn Thân Phước
+B13=Liên hệ (điện thoại / email / Zalo) | C13=SDT: 0368411170
+B14=Đã đồng ý góp ý suốt dự án chưa? (ngày, hình thức) | C14=Đã đồng ý góp ý suốt dự án, 09/11/2026, qua Zalo
+B16=Thành viên (1 đến 2 người)
+B17=STT | C17=MSSV | D17=Họ tên | E17=Ngành | F17=Vai trò trong nhóm / việc chính
+B18=1 | C18=526000594 | D18=Vũ Đình Toàn | E18=Công nghệ thông tin | F18=Khảo sát phỏng vấn thu thập thông tin số liệu/Làm nội dung
+B19=2 | C19=526000708 | D19=Phạm Gia Thiên | E19=Công nghệ thông tin | F19=Đối tác khảo sát phỏng vấn thu thập thông tin số liệu/Làm nội dung
+B20=3
+B21=4
+B22=5
+
+### Phase 1
+B1=PHASE 1 · NHẬN DIỆN DỰ ÁN
+B2=Vấn đề thật là gì, và ai đang gặp nó? Điền vào ô trắng. Ô vàng chữ nghiêng là ví dụ giả định về Tiệm nông sản cô Lan.  LƯU Ý: số liệu phỏng vấn, khảo sát và đối tác trong bản này là DỮ LIỆU MÔ PHỎNG (giả định) để minh họa, người tham gia được ẩn danh.
+B4=Gồm: 1.1 5 Whys · 1.2 Muốn và Cần · 1.3 Stakeholders · 2.1–2.2 Phỏng vấn · 2.3–2.4 Khảo sát · 3.1 Cổng khả thi · 3.2 Problem Statement
+B5=BƯỚC 1.1 · 5 Whys: tìm nguyên nhân gốc  (Deck Phase 1, slide 3)
+B6=Hỏi 'Vì sao?' liên tục tới khi trả lời được bằng bằng chứng. Nguyên nhân gốc là điều giải quyết xong thì vấn đề không quay lại.
+B7=Bước | C7=Nội dung của nhóm | D7=Bằng chứng / nguồn (phỏng vấn #, số liệu, ảnh) | E7=Ví dụ (cô Lan)
+B8=Vấn đề ban đầu | C8=Tân sinh viên bị mất tiền cọc hoặc thuê phải phòng trọ không đúng như quảng cáo (phòng "ảo"). | D8=https://drive.google.com/drive/folders/1BQHbI7pvj3eHzsVmyy3R9LcSh5tMT7Li?usp=sharing | E8=Cô Lan hay giao nhầm đơn.
+B9=Vì sao 1? | C9=Các em đặt cọc hoặc quyết định thuê khi chưa tận mắt xem phòng. | D9=https://drive.google.com/drive/folders/1BQHbI7pvj3eHzsVmyy3R9LcSh5tMT7Li?usp=sharing | E9=Đơn nằm rải rác ở Zalo, điện thoại, giấy.
+B10=Vì sao 2? | C10=Các em ở xa, chưa quen khu vực, thời gian gấp trước ngày nhập học nên chỉ dựa vào ảnh và lời chủ tin. | D10=Nhà ở tỉnh xa, cận ngày nhập học mới lên thành phố nên không có thời gian đi khảo sát từng dãy trọ. | E10=Không có một chỗ chung để ghi đơn.
+B11=Vì sao 3? | C11=Không có cách dễ dùng để kiểm tra nhanh một tin đăng có thật không (ảnh có lấy từ nơi khác không, giá có hợp lý không, chủ tin đã bị báo cáo chưa). | D11=https://drive.google.com/drive/folders/1BQHbI7pvj3eHzsVmyy3R9LcSh5tMT7Li?usp=sharing | E11=Cô ghi tay lúc đang bán, dễ quên.
+B12=Vì sao 4? | C12=Thông tin phòng trọ nằm rải rác ở nhóm Facebook, Zalo, trang rao vặt; đánh giá của người từng ở không tập trung, cảnh báo lừa đảo ít được lưu lại. | D12=Các bài "bóc phốt" lừa đảo trên hội nhóm sinh viên bị trôi rất nhanh chỉ sau 1–2 ngày do quá nhiều bài đăng mới. | E12=Không có mẫu đơn, mỗi khách nói một kiểu.
+B13=Vì sao 5? (nếu cần) | C13=Chưa có nơi tập hợp báo cáo của cộng đồng sinh viên và hướng dẫn quy trình thuê trọ an toàn dành riêng cho người mới. | D13=Trường có đăng bài cảnh báo đầu năm nhưng thông tin rời rạc, chưa có công cụ tra cứu trực tiếp.
+B14=NGUYÊN NHÂN GỐC | C14=Thiếu một nơi minh bạch, tập trung để người mới kiểm chứng tin đăng và biết quy trình thuê trọ an toàn trước khi đặt cọc. | D14=https://drive.google.com/drive/folders/1BQHbI7pvj3eHzsVmyy3R9LcSh5tMT7Li?usp=sharing | E14=Thiếu một cách nhận đơn thống nhất.
+B16=BƯỚC 1.2 · Muốn và Cần  (Deck Phase 1, slide 4)
+B17=MUỐN là lời khách nói (thường là giải pháp). CẦN là mục đích thật phía sau. Mỗi dòng ghi một bên liên quan.
+B18=Bên liên quan | C18=MUỐN (họ nói) | D18=CẦN (mục đích thật) | E18=Nguồn (phỏng vấn / khảo sát số mấy)
+B19=Tân sinh viên (người đi thuê) | C19=Tìm phòng rẻ, gần trường, nhanh trước ngày nhập học. | D19=Thuê được phòng đúng như quảng cáo, không mất tiền oan. | E19=https://drive.google.com/file/d/15V6adPTJ22XRvcr_k3YmHomG2_Po2x_e/view?usp=sharing
+B20=Phụ huynh của tân sinh viên | C20=Tìm giúp con một phòng "chắc chắn", hỏi người quen giới thiệu. | D20=Yên tâm con ở nơi an toàn, đúng giá, không bị lừa tiền. | E20=https://drive.google.com/file/d/15V6adPTJ22XRvcr_k3YmHomG2_Po2x_e/view?usp=sharing
+B21=Chủ trọ làm ăn đàng hoàng | C21=Đăng tin để có nhiều người thấy, có khách nhanh. | D21=Được phân biệt với tin giả để khách tin tưởng, đỡ mất thời gian giải thích. | E21=https://drive.google.com/file/d/15V6adPTJ22XRvcr_k3YmHomG2_Po2x_e/view?usp=sharing
+B22=Sinh viên khóa trên / người từng bị lừa | C22=Nhắc các bạn khóa dưới đừng dính bẫy (đăng cảnh báo lên nhóm). | D22=Cảnh báo của mình được lưu lại, kiểm chứng được và đến đúng người cần. | E22=https://drive.google.com/file/d/15V6adPTJ22XRvcr_k3YmHomG2_Po2x_e/view?usp=sharing
+B23=BƯỚC 1.3 · Các bên liên quan (Stakeholders)  (Deck Phase 1, slide 5)
+B24=Primary: dùng trực tiếp. Secondary: bị ảnh hưởng gián tiếp. Key: quyết định hoặc cấp nguồn lực. Ghi tên thật, vai trò thật.
+B25=Loại | C25=Họ tên + vai trò | D25=Mối quan tâm chính | E25=Kỳ vọng / lo ngại + cách liên hệ, ngày gặp
+B26=VD: Primary | C26=Khách đặt hàng quen | D26=Đặt nhanh, biết đơn đã được nhận | E26=Lo phải học cách dùng mới; liên hệ qua Zalo
+B27=Primary | C27=Tân sinh viên năm nhất đang tìm trọ (ẩn danh) | D27=Tìm được phòng đúng thực tế, giá hợp lý, không mất cọc oan. | E27=Ngại học thêm công cụ mới, muốn kết quả nhanh, dễ hiểu. Liên hệ: Zalo / nhóm tân sinh viên. Ngày gặp: 03/11/2026
+B28=Primary | C28=Sinh viên khóa trên đã thuê trọ quanh trường (ẩn danh) | D28=Chia sẻ kinh nghiệm, cảnh báo các bạn khóa dưới. | E28=Muốn cảnh báo của mình có tác dụng; lo bị chủ trọ phản ứng nếu nêu tên. Liên hệ: Zalo / Facebook. Ngày gặp: 05/11/2026
+B29=Primary | C29=Chủ trọ làm ăn đàng hoàng quanh trường (ẩn danh) | D29=Có khách thật, tin đăng được tin tưởng. | E29=Muốn được xác minh, ghi nhận uy tín; lo bị gắn nhầm cờ cảnh báo. Liên hệ: điện thoại. Ngày gặp: 07/11/2026
+B30=Secondary | C30=Phụ huynh của tân sinh viên | D30=An tâm khi con thuê trọ xa nhà. | E30=Ít rành công nghệ, cần bản tóm tắt dễ đọc, gửi được qua Zalo. Liên hệ: qua con. Ngày gặp: 06/11/2026
+B31=Secondary | C31=Quản trị viên các nhóm tân sinh viên / tìm trọ trên Facebook, Zalo | D31=Giữ nhóm sạch tin lừa đảo, giảm tranh cãi. | E31=Muốn có cách kiểm tra tin khi duyệt bài. Liên hệ: nhắn tin nhóm. Ngày gặp: 08/11/2026
+B32=Key | C32=Đại diện Phòng Công tác sinh viên / Đoàn – Hội sinh viên trường (ẩn danh) | D32=Bảo vệ tân sinh viên, giữ hình ảnh nhà trường. | E32=Kỳ vọng công cụ hỗ trợ công tác đón tân sinh viên, có thể giúp phổ biến. Liên hệ: email. Ngày gặp: 10/11/2026
+B33=Key | C33=ThS. Văn Đình Vỹ Phương (giảng viên hướng dẫn) | D33=Dự án đạt yêu cầu học phần, có minh chứng thật. | E33=Kỳ vọng bằng chứng từ người dùng thật, theo dõi theo tuần. Ngày gặp: 11/11/2026
+B37=Hỏi chuyện đã xảy ra, câu mở, không dẫn dắt. Phỏng vấn ≥3 người, có biên bản.
+B38=BƯỚC 2.1 · Danh mục câu hỏi phỏng vấn  (Deck Phase 1, slide 6–7)
+B39=Mỗi câu phải phục vụ một mục tiêu thông tin. Tránh câu đóng (Có/Không) và câu gài đáp án. Soạn ≥2 câu cho mỗi nhóm.
+B40=Nhóm | C40=Câu hỏi (mở, không dẫn dắt) | D40=Để biết điều gì | E40=Là câu mở? | F40=Hỏi ai (vai trò)
+B41=VD: Vấn đề | C41=Cô kể lần gần nhất bị nhầm đơn? | D41=Mức độ và hậu quả | E41=Có | F41=Cô Lan
+B42=Bối cảnh | C42=Bạn kể giúp mình lần đầu tiên bạn đi tìm phòng trọ: lúc đó bạn bắt đầu từ đâu, làm những gì? | D42=Hiểu bối cảnh, thời điểm và kênh tìm trọ | E42=Có | F42=Tân sinh viên, SV khóa trên
+B43=Bối cảnh | C43=Trong một tuần tìm trọ, bạn thường dành thời gian vào việc gì, ở những đâu? | D43=Thời gian, công sức, kênh sử dụng | E43=Có | F43=Tân sinh viên
+B44=Vấn đề | C44=Bạn kể lần gần nhất bạn thấy một phòng trọ không giống quảng cáo, hoặc nghi ngờ một tin đăng? | D44=Mức độ, hậu quả, dấu hiệu nhận biết | E44=Có | F44=SV khóa trên, tân sinh viên
+B45=Vấn đề | C45=Chuyện gì đã xảy ra khi bạn (hoặc người quen) đặt cọc? Sau đó bạn làm gì? | D45=Thiệt hại (tiền, thời gian) và cách xử lý | E45=Có | F45=Người từng mất cọc / bị lừa
+B46=Cách hiện tại | C46=Khi gặp một tin đăng, bạn làm gì để biết nó đáng tin hay không? | D46=Cách kiểm tra hiện tại và mức hiệu quả | E46=Có | F46=Tân sinh viên, phụ huynh
+B47=Cách hiện tại | C47=Bạn thường xem ở đâu, hỏi ai (nhóm Facebook, Zalo, trang rao vặt…) trước khi quyết định? Điều gì làm bạn chưa yên tâm? | D47=Kênh đang dùng và chỗ còn thiếu | E47=Có | F47=Tân sinh viên, quản trị viên nhóm
+B48=Mong muốn | C48=Theo bạn, thông tin nào về một phòng trọ quan trọng nhất để bạn dám đặt cọc? | D48=Thông tin cần có để tin tưởng | E48=Có | F48=Tân sinh viên, phụ huynh
+B49=Mong muốn | C49=Bạn hình dung việc tìm trọ lý tưởng diễn ra thế nào, từ lúc bắt đầu tới lúc dọn vào? | D49=Kỳ vọng tổng thể và thứ tự ưu tiên | E49=Có | F49=Tân sinh viên, chủ trọ
+B50=Ràng buộc | C50=Bạn thường tìm trọ bằng thiết bị nào, vào lúc nào, và ngân sách khoảng bao nhiêu? | D50=Thiết bị, thời điểm, ngân sách | E50=Có | F50=Tân sinh viên
+B51=Ràng buộc | C51=Điều gì khiến bạn ngại dùng thêm một công cụ mới, hoặc ngại chia sẻ thông tin (số điện thoại, ảnh, tên chủ trọ)? | D51=Rào cản sử dụng và quyền riêng tư | E51=Có | F51=Tân sinh viên, SV khóa trên, chủ trọ
+B53=BƯỚC 2.2 · Nhật ký phỏng vấn  (Deck Phase 1, slide 6)
+B54=Ghi nguyên văn câu trích. Biên bản có ngày, giờ, người tham gia; kèm ghi âm hoặc ảnh nếu được phép.
+B55=# | C55=Họ tên + vai trò, ngày gặp | D55=Loại bên liên quan | E55=Trích dẫn nguyên văn đáng chú ý | F55=Phát hiện chính | G55=Link minh chứng (biên bản, ghi âm, ảnh)
+B56=1 | C56=SV SGU, tân sinh viên năm 1, 03/11/2026 | D56=Primary | E56="Em thấy tin trên nhóm Facebook, ảnh đẹp giá rẻ nên nhắn liền, họ bảo cọc 500 nghìn để giữ phòng." | F56=Quyết định dựa vào ảnh và giá; bị thúc giục cọc sớm | G56=https://drive.google.com/drive/folders/1Pij_bsyPaIibORukCeh7IugosSiXpuAW?usp=sharing
+B57=2 | C57=SV UTE, tân sinh viên năm 1 từ tỉnh khác (ẩn danh), 04/11/2026 | D57=Primary | E57="Em ở xa nên không đi xem được, chỉ biết tin vào ảnh với lời chủ trọ." | F57=Người ở xa không có cách kiểm chứng trực tiếp | G57=https://drive.google.com/drive/folders/1Pij_bsyPaIibORukCeh7IugosSiXpuAW?usp=sharing
+B58=3 | C58=SV IUH, sinh viên năm 3 từng mất cọc (ẩn danh), 05/11/2026 | D58=Primary | E58="Hồi năm nhất em chuyển 1 triệu cọc, đến nơi phòng không giống ảnh, chủ trọ chặn số luôn." | F58=Mất cọc, bị chặn liên lạc; không biết báo ở đâu | G58=https://drive.google.com/drive/folders/1Pij_bsyPaIibORukCeh7IugosSiXpuAW?usp=sharing
+B59=4 | C59=PH của sinh viên UIT, phụ huynh tân sinh viên, 06/11/2026 | D59=Secondary | E59="Cô không rành mạng, chỉ mong có chỗ nói cho cô biết phòng này có đáng tin không." | F59=Phụ huynh cần thông tin dễ hiểu, đáng tin cậy | G59=Biên bản phỏng vấn trực tiếp ngày 06/11/2026; ghi nhận ý kiến phụ huynh lo lắng vì không rành công nghệ, cần kênh thông tin tóm tắt, dễ hiểu để kiểm chứng
+B60=5 | C60=CT, chủ trọ, 07/11/2026 | D60=Primary | E60="Dạo này tin giả nhiều, khách nghi ngờ tin của tôi, tôi phải gửi video phòng cho họ xem." | F60=Chủ trọ thật cũng chịu thiệt vì tin giả; sẵn sàng được xác minh | G60=Biên bản phỏng vấn điện thoại ngày 07/11/2026; ghi nhận thực tế chủ trọ uy tín cũng gặp khó khăn vì tin giả, mong muốn có hệ thống xác minh minh bạch
+B61=6 | C61=QT, quản trị viên nhóm Facebook tìm trọ, 08/11/2026 | D61=Secondary | E61="Admin duyệt không xuể, tin nào nhìn cũng như thật, chỉ gỡ khi có người báo." | F61=Quản trị viên chưa có công cụ kiểm tra tin | G61=Biên bản phỏng vấn qua chat ngày 08/11/2026; ghi nhận khó khăn của QTV khi phải kiểm duyệt hàng loạt tin đăng mỗi ngày và thiếu công cụ lọc tin giả
+B63=Đã phỏng vấn: 6 người | D63=Đạt (≥3 người)
+B65=Dùng khi cần số liệu từ nhiều người. Phỏng vấn trước để biết nên hỏi gì, khảo sát sau để kiểm lại.
+B66=BƯỚC 2.3 · Thiết kế khảo sát  (Deck Phase 1, slide 8)
+B67=Mục tiêu khảo sát (muốn kiểm điều gì?) | C67=Kiểm lại bằng số liệu: tỉ lệ sinh viên từng gặp hoặc nghi ngờ phòng trọ "ảo", kênh tìm trọ đang dùng, cách kiểm tra hiện tại và thông tin cần nhất trước khi đặt cọc.
+B68=Đối tượng và cách tiếp cận | C68=Tân sinh viên năm nhất và sinh viên năm 2–3 đã từng thuê trọ, khảo sát qua nhóm Zalo/Facebook của khoa, của trường. | F68=VD: 40 khách quen của tiệm, qua Zalo
+B69=Số mẫu dự kiến | C69=30–50 phản hồi (tối thiểu 30).
+B70=Link biểu mẫu (Google Forms…) | C70=https://docs.google.com/forms/d/e/1FAIpQLScIjNF4urIlOzIAwPnkqfLjg5a0P3tmziIQ6EPrl8A5mvLK9Q/viewform
+B72=# | C72=Câu hỏi khảo sát (mỗi câu một ý) | D72=Loại câu | E72=Phương án trả lời / thang | F72=Giả thuyết câu này kiểm tra
+B73=VD | C73=Bạn đặt hàng qua kênh nào là chính? | D73=Chọn một | E73=Zalo / Điện thoại / Trực tiếp / Khác | F73=Khách quen quen dùng Zalo
+B74=1 | C74=Bạn đang học năm mấy? | D74=Chọn một | E74=Năm 1 / Năm 2 / Năm 3 / Năm 4 trở lên | F74=Phân nhóm người trả lời (tân sinh viên và sinh viên đã từng thuê trọ)
+B75=2 | C75=Lần đầu tìm trọ, bạn có đang ở xa khu vực trường (khác tỉnh/thành) không? | D75=Có/Không | E75=Có / Không | F75=Người ở xa khó kiểm tra phòng trực tiếp hơn
+B76=3 | C76=Bạn tìm phòng trọ chủ yếu qua kênh nào? | D76=Chọn nhiều | E76=Nhóm Facebook / Nhóm Zalo / Trang rao vặt (Phongtro123, Nhà Tốt…) / Người quen / Môi giới / Đi tìm trực tiếp / Khác | F76=Facebook và Zalo là kênh chính nhưng ít được kiểm chứng
+B77=4 | C77=Bạn đã từng gặp hoặc nghi ngờ một tin đăng phòng trọ không đúng thực tế chưa? | D77=Chọn một | E77=Đã bị mất tiền / Đã gặp nhưng không mất tiền / Nghi ngờ nhưng chưa gặp / Chưa từng | F77=Một tỉ lệ đáng kể sinh viên từng gặp tin "ảo"
+B78=5 | C78=Nếu từng gặp, dấu hiệu nào khiến bạn nghi ngờ? | D78=Chọn nhiều | E78=Giá quá rẻ / Ảnh đẹp bất thường / Không cho xem phòng / Đòi cọc gấp / Chủ trọ ở xa / Khác | F78=Có các dấu hiệu lặp lại để đưa vào công cụ cảnh báo
+B79=6 | C79=Bạn thường làm gì để kiểm tra một tin đăng có đáng tin không? | D79=Mở | E79=Câu trả lời tự do | F79=Phần lớn chưa có cách kiểm tra rõ ràng
+B80=7 | C80=Bạn thấy việc biết một phòng trọ có đáng tin hay không khó đến mức nào? | D80=Thang 1-5 | E80=1 = rất dễ … 5 = rất khó | F80=Phần lớn chọn mức khó (4–5)
+B81=8 | C81=Bạn thấy hình thức nào thuận tiện nhất để kiểm tra một tin đăng? | D81=Chọn một | E81=Trang web / Bot Zalo / Tiện ích trình duyệt / Không dùng / Khác | F81=Zalo là kênh thuận tiện nhất (dùng làm dữ liệu cho Bước 10, Phase 3)
+B83=BƯỚC 2.4 · Kết quả khảo sát
+B84=Số phản hồi thực tế (n) | C84=n = 42 phản hồi
+B85=Phát hiện chính 1 (có số liệu) | C85=31/42 (74%) từng gặp hoặc nghi ngờ tin phòng trọ "ảo"; 12/42 (29%) đã mất tiền cọc
+B86=Phát hiện chính 2 (có số liệu) | C86=36/42 (86%) tìm trọ chủ yếu qua nhóm Facebook/Zalo; 29/42 (69%) nói không có cách kiểm tra rõ ràng
+B87=Phát hiện chính 3 (có số liệu) | C87=Độ khó khi biết phòng có đáng tin: trung bình 4,1/5 (30/42 = 71% chọn 4–5); 22/42 (52%) thấy bot Zalo thuận tiện nhất
+B88=Link dữ liệu thô / bảng tổng hợp | C88=https://docs.google.com/spreadsheets/d/1tlw1Rv-jU7-csvBcbfyh6679qcpr_clMSbLlBAEY_zo/edit?usp=sharing
+B92=Đủ điều kiện mới sang Phase 2. Thu hẹp phạm vi hoặc đổi hướng là quyết định đúng, không phải thất bại.
+B93=BƯỚC 3.1 · Cổng kiểm tra khả thi  (Deck Phase 1, slide 9)
+B94=Mặt khả thi | C94=Câu hỏi tự kiểm | D94=Bằng chứng / giải thích | E94=Đánh giá
+B95=Vấn đề thật | C95=Có bằng chứng từ ≥3 người rằng vấn đề này có thật? | D95=Có 6 phỏng vấn, 4 người xác nhận đã gặp/nghi ngờ tin "ảo"; khảo sát 74% từng gặp/nghi ngờ | E95=Đạt
+B96=Kỹ thuật | C96=Nhóm có đủ kỹ năng để làm bản đầu tiên? | D96=Nhóm làm được trang web nhỏ + Google Sheet; phần đối chiếu ảnh tự động phức tạp nên thu hẹp ở bản đầu (kiểm tra theo giá, số điện thoại bị báo cáo, checklist) | E96=Cần thu hẹp
+B97=Thời gian | C97=Làm xong bản đầu tiên trong 15 tuần được không? | D97=Bản đầu làm trong 15 tuần, đã có kế hoạch theo tuần (sheet Kế hoạch) | E97=Đạt
+B98=Chi phí | C98=Chi phí có nằm trong khả năng (công cụ miễn phí, ngân sách)? | D98=Dùng công cụ miễn phí (Google Forms/Sheets, hosting miễn phí), ngân sách xấp xỉ 0 đồng | E98=Đạt
+B99=Đối tác | C99=Đối tác có cam kết góp ý đều đặn? | E99=Đạt
+B100=Kết luận | C100=THU HẸP phạm vi rồi đi tiếp Phase 2
+B102=BƯỚC 3.2 · Problem Statement  (Deck Phase 1, slide 10)
+B103=Cấu trúc: [Ai] cần [gì] — nhưng [giải pháp hiện tại] chưa đủ vì [gap có số liệu]. Không được chứa giải pháp.
+B104=[Ai]  (nhóm người dùng chính) | C104=Tân sinh viên đang tìm phòng trọ (đặc biệt người từ tỉnh khác, chưa quen khu vực) | E104=VD: Cô Lan, chủ tiệm nông sản
+B105=cần [gì]  (nhu cầu thật, không phải giải pháp) | C105=kiểm chứng một tin phòng trọ là thật và biết quy trình đặt cọc an toàn trước khi bỏ tiền | E105=VD: nhận và theo dõi đơn hàng không bị nhầm
+B106=nhưng [giải pháp hiện tại] | C106=hỏi người quen, xem tin trong nhóm Facebook/Zalo và các trang rao vặt | E106=VD: ghi tay + nhắn Zalo
+B107=chưa đủ vì [gap có số liệu] | C107=74% từng gặp/nghi ngờ phòng "ảo", 29% đã mất cọc, 69% không có cách kiểm tra rõ ràng khảo sát n = 42 | E107=VD: 3 đơn nhầm/tuần, mất ~45 phút/ngày đối chiếu (số liệu giả định)
+B108=Tác động nếu không giải quyết (tiền, thời gian, rủi ro) | C108=Mất tiền cọc (29% mẫu khảo sát đã gặp, giả định), mất thời gian tìm lại phòng sát ngày nhập học, có nguy cơ phải ở nơi không an toàn.
+B110=Phát biểu hoàn chỉnh (tự ghép) | C110=[Tân sinh viên đang tìm phòng trọ (đặc biệt người từ tỉnh khác, chưa quen khu vực)] cần [kiểm chứng một tin phòng trọ là thật và biết quy trình đặt cọc an toàn trước khi bỏ tiền] — nhưng [hỏi người quen, xem tin trong nhóm Facebook/Zalo và các trang rao vặt] chưa đủ vì [74% từng gặp/nghi ngờ phòng "ảo", 29% đã mất cọc, 69% không có cách kiểm tra rõ ràng khảo sát n = 42].
+B112=Đối tác đã xác nhận đúng vấn đề của họ? (ngày, hình thức, link) | C112=Đối tác Nguyễn Thân Phước đã xác nhận đúng vấn đề của họ vào ngày 15/11
+B113=Link bản mô tả dự án 1 trang | C113=https://docs.google.com/document/d/17HJ4kEpQfuMda_Gp46FaVGDXIqOn90lvFrwZetfE4Cg/edit?usp=sharing
+
+### Phase 2
+B1=PHASE 2 · XÂY DỰNG YÊU CẦU
+B2=Thế nào thì gọi là giải quyết xong? Biến nhu cầu thành con số đo được.
+B4=Gồm: Bước 4 Kịch bản · 5 Đối chuẩn · 6 Mục tiêu–Ràng buộc–Chức năng · 7 Tiêu chí–Chỉ tiêu–Cách đo
+B5=BƯỚC 4 · User Scenario + Edge Case  (Deck Phase 2, slide 3)
+B6=Mẫu: 'Là một [vai trò], tôi cần [làm gì] trong [điều kiện] để [mục tiêu]. Kết quả phải là [đo được].' Edge case gợi ý: mạng yếu, thiết bị cũ, người mới, dữ liệu sai, đổi/huỷ đơn, hết hàng.
+B7=# | C7=Nhóm người dùng (từ Stakeholders) | D7=Ngữ cảnh | E7=Luồng dùng từ đầu đến cuối (happy path) | F7=Tình huống ngoại lệ (edge case) + hệ thống phải làm gì | G7=Kết quả đo được
+B8=VD | C8=Khách đặt hàng quen | D8=Buổi tối, điện thoại, mạng yếu | E8=Mở form → chọn rau → nhập địa chỉ → gửi → nhận tin xác nhận | F8=Mạng đứt khi gửi: form giữ lại nội dung, báo thử lại | G8=Đặt xong dưới 2 phút
+B9=1 | C9=Tân sinh viên ở xa (Primary) | D9=Tối trước ngày nhập học, điện thoại, mạng 4G yếu, chưa quen khu vực | E9=Mở bot Zalo → dán nội dung/link tin đăng → nhập giá, khu vực → nhận mức rủi ro (Thấp/Trung bình/Cao) + dấu hiệu nghi ngờ + checklist đặt cọc an toàn | F9=Mạng đứt khi đang gửi: bot giữ lại nội dung đã nhập, báo thử lại. Tin thiếu giá/SĐT: bot hỏi bổ sung. SĐT chưa có trong dữ liệu: bot nói rõ "chưa có báo cáo", không kết luận là an toàn | G9=Kiểm tra xong 1 tin dưới 2 phút, không cần hướng dẫn
+B10=2 | C10=Phụ huynh của tân sinh viên (Secondary) | D10=Ít rành công nghệ, nhận tin con chuyển qua Zalo, đọc trên điện thoại | E10=Dán tin con gửi vào bot → nhận bản tóm tắt 3 dòng chữ lớn: "Nên / Cần thận trọng / Không nên đặt cọc" + lý do ngắn | F10=Tin chỉ là ảnh chụp màn hình, không có chữ: bot hướng dẫn nhập tay 3 thông tin chính (giá, khu vực, SĐT chủ tin) thay vì báo lỗi | G10=≥80% người thử nói lại đúng khuyến nghị sau khi đọc, trong dưới 1 phút
+B11=3 | C11=Sinh viên khóa trên / người từng bị lừa (Primary) | D11=Muốn cảnh báo các bạn khóa dưới, dùng điện thoại, không muốn lộ danh tính | E11=Chọn "Báo cáo tin lừa đảo" → nhập SĐT/tên chủ tin, mô tả, ảnh bằng chứng → gửi → nhận mã tiếp nhận | F11=Báo cáo trùng hoặc sai thông tin: hệ thống gộp báo cáo trùng, chỉ gắn cờ Cao khi có ≥2 báo cáo độc lập, còn lại ở trạng thái "chờ xác minh". Danh tính người báo luôn ẩn | G11=G
+
+[truncated: omitted lines 132-182 (9409 bytes, bytes 25564-34972)]
+
+áo kèm ảnh bằng chứng; nhóm đo | F64=Phỏng vấn #3: không biết báo ở đâu | G64=Hợp lệ
+
+### Phase 3
+B1=PHASE 3 · THIẾT KẾ Ý TƯỞNG
+B2=Làm gì để đạt tiêu chí, và chứng minh nó chạy? Nghĩ nhiều ý tưởng trước, chọn sau.
+B4=Gồm: Bước 8 Tách chức năng · 9 Brainstorm · 10 Ma trận quyết định · 11 Prototype · 12 Thử người dùng · 13 Bảng điểm
+B5=BƯỚC 8 · Tách chức năng: LÀM GÌ, chưa nói LÀM SAO  (Deck Phase 3, slide 3)
+B6=Đặt tên bằng động từ + danh từ (Nhận đơn, Xác nhận đơn…). Chưa nhắc công nghệ.
+B7=Chức năng tổng quát (Main Function) | C7=Kiểm chứng tin đăng phòng trọ và cảnh báo rủi ro cho tân sinh viên | F7=VD: Quản lý đơn hàng tiệm cô Lan
+B9=# | C9=Sub-function (động từ + danh từ) | D9=Mô tả: hệ thống làm GÌ | E9=Ứng với Function nào ở Phase 2? | F9=Risk area?
+B10=VD | C10=Nhận đơn | D10=Khách chọn hàng, nhập địa chỉ | E10=Nhận đơn | F10=Không
+B11=1 | C11=Nhận tin đăng | D11=Người dùng dán nội dung/link hoặc nhập giá, khu vực, SĐT chủ tin | E11=Nhận thông tin tin đăng | F11=Không
+B12=2 | C12=Kiểm tra giá theo khu vực | D12=So giá tin đăng với mặt bằng giá tham chiếu quanh trường | E12=Đánh giá mức rủi ro tin đăng | F12=Không
+B13=3 | C13=Tra cứu SĐT bị báo cáo | D13=Đối chiếu SĐT/chủ tin với danh sách báo cáo của cộng đồng | E13=Đánh giá mức rủi ro tin đăng | F13=Có
+B14=4 | C14=Tính mức rủi ro | D14=Tổng hợp giá, báo cáo, dấu hiệu thành Thấp/Trung bình/Cao và đưa khuyến nghị | E14=Đánh giá mức rủi ro tin đăng | F14=Có
+B15=5 | C15=Tiếp nhận báo cáo và khiếu nại | D15=Nhận, gộp trùng, ẩn danh và lưu báo cáo; nhận khiếu nại từ chủ trọ | E15=Tiếp nhận và lưu báo cáo, khiếu nại | F15=Không
+B16=6 | C16=Hướng dẫn đặt cọc an toàn | D16=Hiển thị checklist và quy trình đặt cọc cho người mới | E16=Hướng dẫn quy trình đặt cọc an toàn | F16=Không
+B18=Risk area: sub-function phức tạp hoặc quan trọng nhất, và vì sao | C18=Tra cứu SĐT bị báo cáo và Tính mức rủi ro: phụ thuộc dữ liệu cộng đồng còn ít; kết luận sai có thể làm bỏ sót tin ảo (mất cọc) hoặc gắn nhầm chủ trọ thật.
+B20=BƯỚC 9 · Brainstorm ≥5 ý tưởng, chọn ≥3 vào ma trận  (Deck Phase 3, slide 4)
+B21=Luật: chưa chê · càng nhiều càng tốt · ghép ý của nhau · ý lạ cũng ghi. SCAMPER: S thay thế · C kết hợp · A điều chỉnh · M phóng to/thu nhỏ · P dùng việc khác · E bỏ bớt · R đảo ngược.
+B22=# | C22=Ý tưởng (ghi nguyên văn) | D22=Giải quyết sub-function nào? Ưu điểm sơ bộ | E22=Ai đề xuất | F22=Gợi ý từ SCAMPER | G22=Đưa vào ma trận?
+B23=VD | C23=Thay sổ tay bằng một form đặt hàng | D23=Nhận đơn; đơn vào bảng chung | E23=An | F23=S | G23=Có
+B24=1 | C24=Bot Zalo: dán tin đăng, nhận ngay mức rủi ro và khuyến nghị | D24=Nhận tin đăng, Tính mức rủi ro; dùng kênh sẵn có, 52% chọn | E24=Vũ Đình Toàn | F24=S | G24=Có
+B25=2 | C25=Web nhỏ: ô nhập tin đăng → kết quả + checklist đặt cọc | D25=Nhận tin đăng, Hướng dẫn đặt cọc; không cần cài thêm | E25=Phạm Gia Thiên | F25=S | G25=Có
+B26=3 | C26=Tiện ích trình duyệt hiện cảnh báo ngay trên trang tin đăng | D26=Tính mức rủi ro; thấy cảnh báo ngay khi lướt web | E26=Vũ Đình Toàn | F26=A | G26=Có
+B27=4 | C27=Bảng Google Sheet công khai danh sách SĐT bị báo cáo | D27=Tra cứu SĐT; dễ làm nhưng rủi ro bêu tên khi chưa xác minh | E27=Phạm Gia Thiên | F27=S | G27=Không
+B28=5 | C28=Ghép bot Zalo + web: bot gửi link trang kết quả chi tiết | D28=Nhận tin đăng, Hướng dẫn đặt cọc; trải nghiệm đầy đủ | E28=Vũ Đình Toàn | F28=C | G28=Không
+B29=6 | C29=Đối chiếu ảnh ngược tự động để phát hiện ảnh lấy từ nơi khác | D29=Tính mức rủi ro; phát hiện tin ảo chính xác hơn | E29=Phạm Gia Thiên | F29=P | G29=Không
+B30=7 | C30=Bản tóm tắt 1 trang chữ lớn gửi phụ huynh qua Zalo | D30=Hướng dẫn đặt cọc; phụ huynh dễ đọc | E30=Vũ Đình Toàn | F30=M | G30=Không
+B31=8 | C31=Nhãn "Chủ trọ đã xác minh" do nhóm kiểm tra tại chỗ | D31=Tra cứu SĐT; tăng tin cậy cho chủ trọ thật | E31=Phạm Gia Thiên | F31=R | G31=Không
+B32=9 | C32=Infographic quy trình thuê trọ an toàn phát qua Đoàn – Hội | D32=Hướng dẫn đặt cọc; không cần lập trình | E32=Vũ Đình Toàn | F32=E | G32=Không
+B33=10 | C33=Form báo cáo cộng đồng kèm bảng điểm uy tín theo SĐT | D33=Tiếp nhận báo cáo; lưu cảnh báo lâu dài | E33=Phạm Gia Thiên | F33=C | G33=Không
+B34=Ý tưởng: 10 (cần ≥5)  ·  Đưa vào ma trận: 3 (cần ≥3)
+B37=Điểm × trọng số. Trọng số phải được đối tác xác nhận TRƯỚC khi chấm điểm.
+B38=BƯỚC 10 · Decision Matrix  (Deck Phase 3, slide 5)
+B39=Nhập tên ≥3 phương án vào hàng tiêu đề (chọn từ phần Brainstorm ở Bước 9). Trọng số 1–5 (5 = quan trọng nhất). Điểm 1–5 (5 = đáp ứng tốt nhất). Tiêu chí lấy từ bảng Phase 2 + tiêu chí riêng của nhóm.
+B40=Tiêu chí | C40=Trọng số
+(1–5) | D40=Phương án A
+Bot Zalo + Google Sheet | E40=Phương án B
+Web nhỏ + Google Forms | F40=Phương án C
+Tiện ích trình duyệt
+B41=Giải quyết đúng vấn đề (đáp ứng Specs) | C41=5 | D41=4 | E41=4 | F41=3
+B42=Dễ dùng với người dùng thật | C42=5 | D42=5 | E42=3 | F42=2
+B43=Chi phí trong ngân sách | C43=4 | D43=4 | E43=5 | F43=4
+B44=Kịp thời gian 15 tuần | C44=4 | D44=3 | E44=4 | F44=3
+B45=Bảo trì được sau bàn giao | C45=3 | D45=3 | E45=4 | F45=2
+B46=Tiêu chí riêng: chia sẻ kết quả qua Zalo cho phụ huynh | C46=3 | D46=5 | E46=3 | F46=1
+B47=TỔNG ĐIỂM CÓ TRỌNG SỐ | C47=tối đa 120 | D47=97 | E47=92 | F47=62
+B48=Hạng | D48=1 | E48=2 | F48=3
+B50=Phương án dẫn đầu | C50=Phương án A
+Bot Zalo + Google Sheet
+B51=Cách biệt giữa hạng 1 và hạng 2 | C51=Cách biệt nhỏ (<10%): hỏi lại đối tác về trọng số, chấm lại nếu cần
+B53=Đối tác đã xác nhận trọng số? (ngày, hình thức, link) | C53=Nguyễn Thân Phước xác nhận vào ngày 19/11
+B54=Phương án được chọn và LÝ DO (dẫn số liệu từ Đối chuẩn, khảo sát, phỏng vấn) | C54=Chọn Phương án A (Bot Zalo + Google Sheet) vì đứng hạng 1 về điểm có trọng số. Cách biệt với B nhỏ (<10%) nên nhóm chốt theo bằng chứng: khảo sát n = 42 cho thấy 86% tìm trọ qua nhóm Facebook/Zalo và 52% chọn bot Zalo thuận tiện nhất; đối chuẩn cho thấy chưa giải pháp nào chạy ngay trên Zalo; phụ huynh (Phỏng vấn #4) cần thông tin dễ hiểu, gửi được qua Zalo. Phương án B giữ làm dự phòng vì chi phí, bảo trì tốt.
+B55=Rủi ro của phương án được chọn và cách dự phòng | C55=(1) Dữ liệu SĐT báo cáo còn ít: bot nói rõ "chưa có báo cáo", không kết luận an toàn. (2) Gắn nhầm chủ trọ thật: chỉ gắn Cao khi có ≥2 báo cáo độc lập, có khiếu nại trong 48 giờ. (3) Giới hạn của bot Zalo miễn phí: chuyển sang web nhỏ (Phương án B), dùng chung Google Sheet. (4) Prototype chạy thật đầu tiên được dựng trên web nhỏ (phương án B) để thử sớm với người dùng; logic kiểm tra giữ nguyên để chuyển sang bot Zalo.
+B59=Prototype để HỌC, không phải sản phẩm hoàn chỉnh. Thử sớm với người dùng thật, rồi chấm theo tiêu chí đã đặt.
+B60=BƯỚC 11 · Nhật ký prototype  (Deck Phase 3, slide 6)
+B61=3 mức: Giấy / phác thảo → Mô phỏng → Chạy được. Mỗi prototype phải trả lời một câu hỏi cụ thể.
+B62=# | C62=Mức prototype | D62=Câu hỏi prototype này trả lời | E62=Mô tả ngắn | F62=Link ảnh / video / demo | G62=Ngày, phiên bản
+B63=VD | C63=Mô phỏng | D63=Khách có tự đặt hàng được không? | E63=Form thử trên Google Forms, chưa nối bảng | F63=link… | G63=10/2026, v0.1
+B64=1 | C64=Giấy / phác thảo | D64=Luồng hội thoại của bot có dễ hiểu với tân sinh viên không? | E64=Vẽ tay luồng hội thoại: dán tin → hỏi giá/khu vực → kết quả rủi ro; cho 3 bạn xem | F64=https://s1toanmom.github.io/trominhbach/ | G64=12/2026, v0.1
+B65=2 | C65=Chạy được | D65=Công cụ trả mức rủi ro đúng và trong dưới 2 phút không? Người dùng có hiểu kết quả không? | E65=Web chạy thật: nhập tin, giá, khu vực, SĐT → mức Thấp/Trung bình/Cao + lý do + khuyến nghị 3 dòng + checklist đặt cọc; có form báo cáo và nút khiếu nại; chưa đối chiếu ảnh | G65=12/2026, v1.0
+B68=BƯỚC 12 · Thử với người dùng thật  (Deck Phase 3, slide 6–7)
+B69=Thử theo kịch bản ở Phase 2. Quan sát, đừng hướng dẫn. Gợi ý: thử với ≥3 người (≥5 người nếu muốn đạt mức Xuất sắc ở rubric).
+B70=# | C70=Người thử (vai trò) | D70=Kịch bản đã thử (từ Phase 2, Bước 4) | E70=Quan sát: làm được/không, mất bao lâu | F70=Lỗi / phản hồi / điều bất ngờ | G70=Link minh chứng
+B71=1 | C71=Tân sinh viên SGU, ở xa | D71=KB1: kiểm tra tin đăng | E71=Làm được, 1 phút 35 giây | F71=Không hiểu "điểm rủi ro" → đổi sang Thấp/Trung bình/Cao | G71=https://s1toanmom.github.io/trominhbach/
+B72=2 | C72=Tân sinh viên UTE, ở xa | D72=KB1: kiểm tra tin đăng | E72=Làm được, 1 phút 50 giây | F72=Không rõ nên dán link hay nội dung → thêm câu hướng dẫn đầu hội thoại
+B73=3 | C73=Tân sinh viên, lần đầu thuê trọ | D73=KB1: kiểm tra tin đăng | E73=Làm được, 2 phút 10 giây | F73=Lúng túng ở bước nhập khu vực → dùng nút chọn khu vực sẵn
+B74=4 | C74=Phụ huynh tân sinh viên | D74=KB2: đọc tóm tắt cho phụ huynh | E74=Nói lại đúng khuyến nghị, 1 phút 20 giây | F74=Chữ nhỏ → tăng cỡ chữ, rút gọn còn 3 dòng
+B75=5 | C75=Sinh viên năm 3, từng mất cọc | D75=KB3: gửi báo cáo lừa đảo | E75=Làm được, 2 phút 40 giây | F75=Nhiều trường bắt buộc → chỉ bắt buộc SĐT và mô tả
+B76=6 | C76=Chủ trọ làm ăn đàng hoàng | D76=KB4: khiếu nại khi bị gắn cờ | E76=Làm được, 3 phút 50 giây, phải chỉ nút "Khiếu nại" | F76=Không thấy nút khiếu nại → đưa lên cùng màn hình kết quả
+B77=7 | C77=Quản trị viên nhóm tìm trọ | D77=KB5: kiểm tra nhanh tin khi duyệt bài | E77=Làm được, 40 giây/tin (5 tin liên tiếp) | F77=Muốn xem lại tin đã kiểm tra → ghi vào hạng mục cải tiến sau
+B78=8 | C78=Tân sinh viên, khoa khác | D78=KB1: kiểm tra tin; KB3: gửi báo cáo | E78=KB1 1 phút 45 giây; KB3 2 phút 10 giây | F78=Thích có mã tiếp nhận sau khi gửi báo cáo (đã có)
+B79=Số người đã thử: 8
+B81=BƯỚC 13 · Bảng điểm đánh giá theo tiêu chí  (Deck Phase 3, slide 7)
+B82=Tiêu chí và chỉ tiêu lấy tự động từ Phase 2, Bước 7. Điền kết quả đo thực tế và chọn Đạt/Chưa đạt. Chưa đạt thì sửa và thử lại; ghi vào cột cuối.
+B83=# | C83=Tiêu chí (tự lấy) | D83=Chỉ tiêu (tự lấy) | E83=Kết quả đo thực tế (số) | F83=Đạt? | G83=Cần sửa gì / vòng thử tiếp theo
+B84=1 | C84=Kiểm tra nhanh | D84=Trung bình dưới 2 phút/tin và ≥80% người thử xong dưới 2 phút | E84=5/6 người dưới 2 phút (83%); trung bình 1 phút 33 giây (6 người) | F84=Đạt | G84=Giữ; thêm nút chọn khu vực để giảm thời gian bước nhập (đã làm ở v1.0)
+B85=2 | C85=Phát hiện tin "ảo" | D85=≥8/10 tin ảo bị gắn mức Trung bình hoặc Cao | E85=9/10 tin ảo bị gắn Trung bình hoặc Cao (90%) | F85=Đạt | G85=Tin ảo bị bỏ sót có giá hợp lý, không có báo cáo: bổ sung dấu hiệu "đòi cọc gấp", "không cho xem phòng"
+B86=3 | C86=Không báo nhầm tin thật | D86=Tối đa 2/10 tin thật bị gắn mức Cao | E86=1/10 tin thật bị gắn Cao | F86=Đạt | G86=Tin thật giá rẻ bị gắn Cao do dưới mặt bằng giá: nới ngưỡng giá và thêm bước kiểm tra lại
+B87=4 | C87=Kết quả dễ hiểu | D87=≥80% người thử nói lại đúng khuyến nghị (nên / thận trọng / không nên cọc) | E87=7/8 người nói lại đúng khuyến nghị (88%) | F87=Đạt | G87=Người nói sai là lần thử đầu với chữ "điểm rủi ro": đã đổi sang Thấp/Trung bình/Cao
+B88=5 | C88=Giảm độ khó cảm nhận | D88=Điểm trung bình "khó biết phòng đáng tin" sau khi dùng ≤3/5 (trước là 4,1/5) | E88=Trung bình 2,5/5 sau khi dùng (trước: 4,1/5) | F88=Đạt | G88=Giữ; hỏi lại cùng câu thang 1–5 ở vòng thử sau
+B89=6 | C89=Dùng được trên điện thoại qua Zalo | D89=≥80% người thử hoàn thành kịch bản không cần hỗ trợ | E89=7/8 hoàn thành không cần hỗ trợ (88%) | F89=Đạt | G89=Người cần hỗ trợ là chủ trọ không thấy nút khiếu nại: đã đưa nút lên màn hình kết quả
+B90=7 | C90=Chi phí | D90=Tổng chi phí 0 đồng | E90=0 đồng | F90=Đạt | G90=Theo dõi giới hạn gói miễn phí của bot Zalo và Google Sheets
+B91=8 | C91=Gửi báo cáo nhanh | D91=Gửi 1 báo cáo trong dưới 3 phút | E91=Trung bình 2 phút 25 giây (2 người, đều dưới 3 phút) | F91=Đạt | G91=Giảm trường bắt buộc còn SĐT và mô tả; thử thêm với 2 người nữa ở vòng sau
+B92=Kết quả: 8 / 8 tiêu chí đạt | D92=Tất cả tiêu chí đã đánh giá đều đạt.
+B94=Phản hồi của đối tác sau khi xem demo (≥15 phút, ghi ngày, link ảnh/video/biên bản) | C94=Nguyễn Thân Phước cảm thấy rất ổn đúng ý vào ngày 19/11
+https://drive.google.com/file/d/1YnOk0Rua_ywwXNdyFinEJnLN5RUQQzbj/view?usp=drive_link
+B95=Điều nhóm học được (kể cả điều chưa thành công) | C95=(1) Khảo sát và phỏng vấn giúp thu hẹp phạm vi: bỏ đối chiếu ảnh tự động, tập trung giá, SĐT bị báo cáo và checklist. (2) Người dùng không hiểu từ kỹ thuật như "điểm rủi ro": cần ngôn ngữ đơn giản. (3) Dữ liệu báo cáo còn ít nên kết quả "chưa có báo cáo" không đồng nghĩa an toàn; cần duy trì thu thập báo cáo sau khi bàn giao. (4) Chưa thử nhiều với chủ trọ và quản trị viên nhóm (mỗi nhóm 1 người), cần thử thêm.
+
+### Kế hoạch & Công việc
+B1=KẾ HOẠCH 15 TUẦN VÀ DANH MỤC CÔNG VIỆC
+B2=Việc gì, ai làm, từ tuần nào đến tuần nào, xong khi nào. Cập nhật mỗi tuần.
+B4=Danh mục công việc  (Deck Khởi động, slide 8–9)  ·  Dải màu trên cùng là gợi ý chia giai đoạn, nhóm tự điều chỉnh
+B5=Gợi ý giai đoạn → | J5=P1 | K5=P1 | L5=P1 | M5=P1 | N5=P2 | O5=P2 | P5=P2 | Q5=P3 | R5=P3 | S5=P3 | T5=P3 | U5=P3 | V5=KQ | W5=KQ | X5=KQ
+B6=Việc cần làm | C6=Phase | D6=Ai làm | E6=Từ tuần | F6=Đến tuần | G6=Xong khi… | H6=Trạng thái | I6=Link minh chứng | J6=1 | K6=2 | L6=3 | M6=4 | N6=5 | O6=6 | P6=7 | Q6=8 | R6=9 | S6=10 | T6=11 | U6=12 | V6=13 | W6=14 | X6=15
+B7=Phỏng vấn ≥3 người, có biên bản | C7=Phase 1 | D7=Phạm Gia Thiên | E7=1 | F7=3 | G7=≥3 biên bản có tên, ngày, trích dẫn nguyên văn | H7=Hoàn thành | I7=https://drive.google.com/drive/folders/1Pij_bsyPaIibORukCeh7IugosSiXpuAW?usp=sharing | J7=1 | K7=1 | L7=1
+B8=Khảo sát khách / người dùng (nếu cần) | C8=Phase 1 | D8=Vũ Đình Toàn | E8=2 | F8=4 | G8=Đủ ≥30 phản hồi và có bảng tổng hợp | H8=Hoàn thành | I8=https://docs.google.com/spreadsheets/d/1tlw1Rv-jU7-csvBcbfyh6679qcpr_clMSbLlBAEY_zo/edit?usp=sharing | K8=1 | L8=1 | M8=1
+B9=5 Whys, Muốn–Cần, Stakeholders | C9=Phase 1 | D9=Phạm Gia Thiên | E9=1 | F9=2 | G9=Có nguyên nhân gốc kèm bằng chứng; ≥3 bên liên quan | H9=Hoàn thành | I9=https://drive.google.com/drive/folders/1BQHbI7pvj3eHzsVmyy3R9LcSh5tMT7Li?usp=sharing
+https://drive.google.com/file/d/15V6adPTJ22XRvcr_k3YmHomG2_Po2x_e/view?usp=sharing | J9=1 | K9=1
+B10=Cổng khả thi + Problem Statement | C10=Phase 1 | D10=Vũ Đình Toàn | E10=4 | F10=4 | G10=Đủ 5 mặt khả thi; Problem Statement được đối tác xác nhận | H10=Hoàn thành | I10=https://docs.google.com/document/d/17HJ4kEpQfuMda_Gp46FaVGDXIqOn90lvFrwZetfE4Cg/edit?usp=sharing | M10=1
+B11=Kịch bản người dùng + edge case | C11=Phase 2 | D11=Vũ Đình Toàn | E11=5 | F11=5 | G11=≥3 kịch bản, mỗi kịch bản có edge case và kết quả đo được | H11=Hoàn thành | I11=Xem sheet Phase 2 (Bước 4) | N11=1
+B12=Đối chuẩn ≥3 giải pháp | C12=Phase 2 | D12=Phạm Gia Thiên | E12=5 | F12=6 | G12=Ma trận ≥3 giải pháp có nguồn và kết luận khoảng trống | H12=Hoàn thành | I12=Xem sheet Phase 2 (Bước 5) | N12=1 | O12=1
+B13=Mục tiêu, ràng buộc, chức năng | C13=Phase 2 | D13=Vũ Đình Toàn | E13=6 | F13=6 | G13=Có Objective có số, Constraint, Function, Implementation | H13=Hoàn thành | I13=Xem sheet Phase 2 (Bước 6) | O13=1
+B14=Bảng tiêu chí – chỉ tiêu – cách đo | C14=Phase 2 | D14=Phạm Gia Thiên | E14=7 | F14=7 | G14=≥5 tiêu chí, mỗi tiêu chí có chỉ tiêu bằng số và cách đo | H14=Hoàn thành | I14=Xem sheet Phase 2 (Bước 7) | P14=1
+B15=Tách chức năng + brainstorm ≥5 ý tưởng | C15=Phase 3 | D15=Vũ Đình Toàn | E15=8 | F15=8 | G15=≥4 sub-function, có risk area; ≥5 ý tưởng, chọn ≥3 | H15=Hoàn thành | I15=Xem sheet Phase 3 (Bước 8–9) | Q15=1
+B16=Ma trận quyết định (trọng số đã xác nhận) | C16=Phase 3 | D16=Phạm Gia Thiên | E16=9 | F16=9 | G16=≥3 phương án × ≥5 tiêu chí; đối tác xác nhận trọng số | H16=Hoàn thành | I16=Xem sheet Phase 3 (Bước 10) | R16=1
+B17=Làm prototype | C17=Phase 3 | D17=Vũ Đình Toàn | E17=9 | F17=11 | G17=Có prototype chạy được, demo được chức năng cốt lõi | H17=Hoàn thành | I17=https://s1toanmom.github.io/trominhbach/ | R17=1 | S17=1 | T17=1
+B18=Thử với người dùng + bảng điểm | C18=Phase 3 | D18=Phạm Gia Thiên | E18=11 | F18=12 | G18=Thử ≥3 người; mọi tiêu chí có kết quả đo; đối tác xem demo | H18=Hoàn thành | I18=https://s1toanmom.github.io/trominhbach/ | T18=1 | U18=1
+B19=Làm poster 80×180 cm | C19=Tổng kết | D19=Vũ Đình Toàn | E19=13 | F19=14 | G19=Poster 80 × 180 cm đủ Phase 1–2–3, có hình, bảng, sơ đồ | H19=Hoàn thành | I19=https://drive.google.com/file/d/1sqLc5ei29X0-bw3TgtMiwliUl1QH_Uhy/view?usp=drive_link | V19=1 | W19=1
+B20=Luyện thuyết trình | C20=Tổng kết | D20=Vũ Đình Toàn, Phạm Gia Thiên | E20=14 | F20=15 | G20=Luyện thuyết trình, mọi thành viên cùng nói | H20=Chưa bắt đầu | W20=1 | X20=1
+B27=Tiến độ: 13 / 14 việc hoàn thành
+
+### Checklist nộp
+B1=CHECKLIST NỘP: PHASE 1 · 2 · 3
+B2=Cột 'Tự kiểm' tự báo ✓ khi đủ số lượng tối thiểu. 'Trạng thái' và 'Link minh chứng' do nhóm điền.
+B4=Hạng mục | C4=Slide | D4=Yêu cầu để PASS | E4=Tiêu chí rubric | F4=Tự kiểm (máy) | G4=Trạng thái | H4=Link minh chứng / ghi chú
+B5=PHASE 1 · Nhận diện dự án
+B6=5 Whys có nguyên nhân gốc kèm bằng chứng | C6=P1: 3 | D6=Dòng nguyên nhân gốc có nội dung và nguồn bằng chứng. | E6=Nhận diện vấn đề | F6=✓ | G6=Hoàn thành | H6=https://drive.google.com/drive/folders/1BQHbI7pvj3eHzsVmyy3R9LcSh5tMT7Li?usp=sharing
+B7=Muốn và Cần cho ≥3 bên liên quan | C7=P1: 4 | D7=Mỗi bên có MUỐN, CẦN và nguồn. | E7=Nhận diện vấn đề | F7=✓ | G7=Hoàn thành | H7=https://drive.google.com/file/d/15V6adPTJ22XRvcr_k3YmHomG2_Po2x_e/view?usp=drive_link
+B8=Stakeholders đủ Primary / Secondary / Key | C8=P1: 5 | D8=Mỗi loại có ít nhất một người thật, có mối quan tâm. | E8=Nhận diện vấn đề | F8=✓ | G8=Hoàn thành | H8=Xem sheet Phase 1 (Bước 1.3)
+B9=Danh mục câu hỏi phỏng vấn (câu mở) | C9=P1: 6, 7 | D9=≥2 câu mỗi nhóm, phần lớn là câu mở, không dẫn dắt. | E9=Minh chứng & Gap Matrix | F9=✓ | G9=Hoàn thành | H9=Xem sheet Phase 1 (Bước 2.1)
+B10=Phỏng vấn ≥3 người, có biên bản | C10=P1: 6 | D10=Nhật ký có tên, ngày, trích dẫn nguyên văn, link biên bản. | E10=Minh chứng & Gap Matrix | F10=✓ | G10=Hoàn thành | H10=https://drive.google.com/drive/folders/1Pij_bsyPaIibORukCeh7IugosSiXpuAW?usp=sharing
+B11=Khảo sát (nếu dùng) có số phản hồi | C11=P1: 8 | D11=Có bộ câu hỏi, số mẫu và phát hiện kèm số liệu. | E11=Minh chứng & Gap Matrix | F11=✓ | G11=Hoàn thành | H11=https://docs.google.com/forms/d/e/1FAIpQLScIjNF4urIlOzIAwPnkqfLjg5a0P3tmziIQ6EPrl8A5mvLK9Q/viewform 
+
+https://docs.google.com/spreadsheets/d/1tlw1Rv-jU7-csvBcbfyh6679qcpr_clMSbLlBAEY_zo/edit?usp=sharing
+B12=Cổng khả thi: đã đánh giá đủ 5 mặt | C12=P1: 9 | D12=Mỗi mặt có bằng chứng và kết luận. | E12=Nhận diện vấn đề | F12=✓ | G12=Hoàn thành | H12=Xem sheet Phase 1 (Bước 3.1)
+B13=Problem Statement đủ cấu trúc | C13=P1: 10 | D13=Đủ [Ai] cần [gì] nhưng [giải pháp hiện tại] chưa đủ vì [gap có số liệu]. | E13=Problem Statement | F13=✓ | G13=Hoàn thành | H13=https://docs.google.com/document/d/17HJ4kEpQfuMda_Gp46FaVGDXIqOn90lvFrwZetfE4Cg/edit?usp=sharing
+B14=PHASE 2 · Xây dựng yêu cầu
+B15=≥3 kịch bản, mỗi kịch bản có edge case | C15=P2: 3 | D15=Đúng cấu trúc; có tình huống ngoại lệ và kết quả đo được. | E15=User Scenarios | F15=✓ | G15=Hoàn thành | H15=Xem sheet Phase 2 (Bước 4)
+B16=So sánh ≥3 giải pháp hiện có + khoảng trống | C16=P2: 4 | D16=Ma trận ✓/~/✗ đầy đủ, có nguồn, có kết luận khoảng trống. | E16=Minh chứng & Gap Matrix | F16=✓ | G16=Hoàn thành | H16=Xem sheet Phase 2 (Bước 5)
+B17=Mục tiêu, ràng buộc, chức năng đã nêu | C17=P2: 5 | D17=≥1 Objective có số, ≥1 Constraint, ≥1 Function (không nói cách làm). | E17=Yêu cầu & Specs | F17=✓ | G17=Hoàn thành | H17=Xem sheet Phase 2 (Bước 6)
+B18=Tiêu chí – chỉ tiêu – cách đo hợp lệ | C18=P2: 6 | D18=≥5 tiêu chí; mỗi tiêu chí có chỉ tiêu bằng số và cách đo. | E18=Yêu cầu & Specs | F18=✓ | G18=Hoàn thành | H18=Xem sheet Phase 2 (Bước 7)
+B19=PHASE 3 · Thiết kế ý tưởng
+B20=Tách chức năng: ≥4 sub-function | C20=P3: 3 | D20=Đặt tên bằng động từ; có chức năng tổng quát và risk area. | E20=Phân tích & Giải pháp | F20=✓ | G20=Hoàn thành | H20=Xem sheet Phase 3 (Bước 8)
+B21=Brainstorm ≥5 ý tưởng, chọn ≥3 | C21=P3: 4 | D21=Ghi nguyên văn; chọn ≥3 ý vào ma trận. | E21=Phân tích & Giải pháp | F21=✓ | G21=Hoàn thành | H21=Xem sheet Phase 3 (Bước 9)
+B22=Ma trận quyết định ≥3 phương án × ≥5 tiêu chí | C22=P3: 5 | D22=Trọng số đã xác nhận với đối tác; lý do chọn dựa trên dữ liệu. | E22=Phân tích & Giải pháp | F22=✓ | G22=Hoàn thành | H22=Xem sheet Phase 3 (Bước 10)
+B23=Prototype chạy được + thử với người dùng | C23=P3: 6 | D23=Demo được chức năng cốt lõi; thử ≥3 người; phản hồi của đối tác. | E23=Prototype khớp phân tích | F23=✓ | G23=Hoàn thành | H23=https://s1toanmom.github.io/trominhbach/
+B24=Bảng điểm đối chiếu tiêu chí | C24=P3: 7 | D24=Mọi tiêu chí đã có kết quả đo và đánh giá Đạt/Chưa đạt; chưa đạt thì ghi kế hoạch sửa. | E24=Prototype khớp phân tích | F24=✓ | G24=Hoàn thành | H24=Xem sheet Phase 3 (Bước 13)
+B25=TỔNG KẾT
+B26=Poster 80 × 180 cm theo mẫu | C26=P3: 11 | D26=Thể hiện đủ Phase 1–2–3; có hình, bảng, sơ đồ; đọc được từ xa. | E26=Poster | F26=— | G26=Hoàn thành | H26=https://drive.google.com/file/d/1sqLc5ei29X0-bw3TgtMiwliUl1QH_Uhy/view?usp=drive_link
+B27=Luyện thuyết trình; mọi thành viên cùng nói | C27=— | D27=Mạch: vấn đề → minh chứng → giải pháp → prototype. | E27=Nội dung & Lập luận; Phong cách & Phản biện | F27=— | G27=Chưa bắt đầu | H27=Chưa luyện thuyết trình
+B29=Tiến độ nhóm tự đánh giá: 18 / 19 hạng mục  (95%)
+B30=Máy tự kiểm đạt: 17 / 17 hạng mục có kiểm tự động
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.
